@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "py-l7-loadbalancer"
+version = "1.0.0"
+description = "Async Layer-7 HTTP/1.1 Reverse Proxy & Load Balancer built from scratch over TCP sockets in Python"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+py-l7-lb = "loadbalancer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
